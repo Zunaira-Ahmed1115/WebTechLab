@@ -1,174 +1,109 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html>
 <head>
-    <title>Zunaira Web Development - Lab Work</title>
+    <title>My Web Development Labs</title>
 
-<style>
-    * {
-        box-sizing: border-box;
-    }
+    <style>
+        body {
+            background-color: #F5F0FA;
+            font-family: Arial;
+            margin: 0;
+            padding: 20px;
+        }
 
-    body {
-        font-family: Arial;
-        background: linear-gradient(135deg, #f5efff, #e8dcff);
-        text-align: center;
-        padding: 50px;
-        margin: 0;
-        color: #3f2866;
-    }
+        h1 {
+            text-align: center;
+            color: #593875;
+        }
 
-    h1 {
-        color: #5b2a86;
-        font-size: 35px;
-        letter-spacing: 2px;
-        margin-bottom: 8px;
-        text-transform: uppercase;
-    }
+        p {
+            text-align: center;
+            color: #654C7A;
+        }
 
-    h2 {
-        color: #7b3fb5;
-        font-size: 30px;
-        margin-top: 0;
-        letter-spacing: 1px;
-    }
-
-    p {
-        color: #665777;
-        font-size: 18px;
-    }
-
-    .tech-line {
-        width: 90px;
-        height: 4px;
-        background: linear-gradient(90deg, #8e5bd6, #c59cff);
-        margin: 20px auto;
-        border-radius: 10px;
-    }
-
-    .container {
-        display: flex;
-        justify-content: center;
-        gap: 35px;
-        margin-top: 40px;
-    }
-
-    .lab {
-        background-color: white;
-        width: 350px;
-        padding: 30px;
-        border-radius: 20px;
-        border: 1px solid #dfcdf9;
-        box-shadow: 0 12px 28px rgba(91, 42, 134, 0.16);
-        transition: 0.3s;
-    }
-
-    .lab:hover {
-        transform: translateY(-7px);
-        box-shadow: 0 18px 35px rgba(91, 42, 134, 0.22);
-    }
-
-    .lab h3 {
-        color: #5b2a86;
-        font-size: 27px;
-        letter-spacing: 1px;
-        text-transform: uppercase;
-    }
-
-    .icon {
-        width: 65px;
-        height: 65px;
-        margin: 0 auto 15px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 16px;
-        background-color: #f0e5ff;
-        color: #6f3aa3;
-        font-size: 25px;
-        font-weight: bold;
-        border: 1px solid #ddc7f7;
-    }
-
-    .lab a {
-        display: inline-block;
-        background: linear-gradient(135deg, #6f3aa3, #8d55c7);
-        color: white;
-        padding: 13px 25px;
-        text-decoration: none;
-        border-radius: 9px;
-        margin-top: 15px;
-        font-size: 16px;
-        font-weight: bold;
-        box-shadow: 0 6px 14px rgba(111, 58, 163, 0.25);
-        transition: 0.2s;
-    }
-
-    .lab a:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 9px 18px rgba(111, 58, 163, 0.35);
-    }
-
-    @media (max-width: 800px) {
         .container {
-            flex-direction: column;
-            align-items: center;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
         }
 
         .lab {
-            width: 90%;
-            max-width: 350px;
+            background-color: white;
+            border: 1px solid #DFD0EF;
+            border-radius: 10px;
+            padding: 20px;
+            width: 250px;
+            text-align: center;
         }
 
-        body {
-            padding: 35px 15px;
+        h2 {
+            color: #765393;
         }
-    }
-</style>
 
+        a {
+            display: inline-block;
+            background-color: #9673B9;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+        }
+
+        a:hover {
+            background-color: #765393;
+        }
+    </style>
 </head>
 
 <body>
 
-<h1>ZUNAiRA WEB DEVELOPMENT</h1>
+    <h1>My Web Development Labs</h1>
 
-<h2>LAB WORK</h2>
+    <p>Welcome to my Web Development Lab Portfolio</p>
 
-<p>Welcome to my Web Development Lab Portfolio</p>
+    <div class="container">
 
-<div class="tech-line"></div>
+        <div class="lab">
+            <h2>Lab 1</h2>
+            <p>HTML Basic Page</p>
+            <a href="1.html">View Lab</a>
+        </div>
 
-<div class="container">
+        <div class="lab">
+            <h2>Lab 2</h2>
+            <p>HTML Second Page</p>
+            <a href="2.html">View Lab</a>
+        </div>
 
-    <div class="lab">
+        <div class="lab">
+            <h2>Lab 3</h2>
+            <p>Login Form</p>
+            <a href="login.html">View Lab</a>
+        </div>
 
-        <div class="icon">&lt;/&gt;</div>
+        <div class="lab">
+            <h2>Lab 4</h2>
+            <p>Styled Login Page</p>
+            <a href="Z-Login.html">View Lab</a>
+        </div>
 
-        <h3>Lab 1</h3>
+        <div class="lab">
+            <h2>Lab 5</h2>
+            <p>World Map</p>
+            <a href="world-map.html">View Lab</a>
+        </div>
 
-        <p>My first Web Development Lab</p>
-
-        <a href="https://zunaira-ahmed1115.github.io/WebTechLab/1.html">
-            VIEW LAB 1
-        </a>
+        <div class="lab">
+            <h2>Lab 6</h2>
+            <p>Calculator</p>
+            <a href="calculator.html">View Lab</a>
+        </div>
 
     </div>
-
-    <div class="lab">
-
-        <div class="icon">{ }</div>
-
-        <h3>Lab 2</h3>
-
-        <p>Beautiful Places of Pakistan</p>
-
-        <a href="https://zunaira-ahmed1115.github.io/WebTechLab/2.html">
-            VIEW LAB 2
-        </a>
-
-    </div>
-
-</div>
 
 </body>
 </html>
+
